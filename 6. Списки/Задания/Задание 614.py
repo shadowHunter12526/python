@@ -5,6 +5,6 @@ def print_matrix(matrix):
         print()
 n = int(input())
 m = int(input())
-arr = [[ 0 if (i == 0 or i == n-1) or (j == 0 or j == m-1) else 1 if (i == 1 or i == n-2) or (j == 1 or j == m-2) else 2 for j in range(m)] for i in range(n)]
+a = 0
+arr = [[ min(i, j, m-j, n-i) for j in range(m)] for i in range(n)]
 print_matrix(arr)
-
